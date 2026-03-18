@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Zenvora Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Zenvora</h1>
+
+<input type="text" id="searchInput" placeholder="Search products...">
+
+<div class="cart-icon" onclick="toggleCart()">
+🛒 <span id="count">0</span>
+</div>
+
+</header>
+
+
+<div class="products" id="products"></div>
+
+
+<div id="cartSidebar" class="cart-sidebar">
+
+<h2>Your Cart</h2>
+
+<div id="cartItems"></div>
+
+<h3>Total ₹<span id="total">0</span></h3>
+
+<a href="checkout.html">
+<button class="checkout-btn">Checkout</button>
+</a>
+
+</div>
+
+
+<!-- PRODUCT MODAL -->
+
+<div id="productModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeModal()">&times;</span>
+
+<img id="modalImage">
+
+<h2 id="modalName"></h2>
+
+<p id="modalPrice"></p>
+
+<label>Size</label>
+<select id="sizeSelect">
+<option>Small</option>
+<option>Medium</option>
+<option>Large</option>
+</select>
+
+<br><br>
+
+<label>Quantity</label>
+<input type="number" id="quantity" value="1" min="1">
+
+<br><br>
+
+<button onclick="addToCartFromModal()">Add To Cart</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
