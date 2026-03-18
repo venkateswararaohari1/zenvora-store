@@ -92,8 +92,8 @@ image:"https://images.unsplash.com/photo-1598300056393-4aac492f4344"
 
 ];
 
-app.get("/products", (req, res) => {
-res.json(products);
+app.get("/", (req, res) => {
+  res.send("API is running 🚀");
 });
 
 app.listen(5000, () => {
